@@ -4,7 +4,7 @@ import streamlit as st
 
 st.set_page_config(page_title="Quản lý điểm sinh viên", layout="wide")
 
-# 1. Dữ liệu minh họa của 10 sinh viên
+# 1.Tạo DataFrame
 df = pd.DataFrame({
     "Họ và tên": ["Nguyễn An", "Trần Văn Bình", "Lê Chí Hào", "Phạm Ngọc Dũng", "Hoàng Thị Hà", "Võ Khánh", "Đặng Ngọc Linh", "Bùi Tuấn Minh", "Đỗ Ngọc Nhi", "Phạm Anh Quân"],
     "Điểm chuyên cần": [9, 8, 10, 6, 7, 4, 8, 9, 5, 10],
